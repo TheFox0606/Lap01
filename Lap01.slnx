@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="Bai2_QuanLySinhVien/Bai2_QuanLySinhVien.csproj" />
   <Project Path="Lap01-02/Bai1_ChuongTrinhDoanSo.csproj" />
   <Project Path="Lap01/Lap01-01.csproj" />
 </Solution>
