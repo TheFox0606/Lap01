@@ -1,5 +1,5 @@
 ﻿using Bai2_QuanLySinhVien;
-
+//NguyenDuyQuang
 namespace Lab01_02
 {
     internal class Program
