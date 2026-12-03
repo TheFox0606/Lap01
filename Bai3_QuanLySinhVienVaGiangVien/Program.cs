@@ -145,7 +145,7 @@ namespace Lab01_03
             }
         }
 
-        // Chức năng 4: Xuất danh sách giáo viên
+        // Chức năng 4: Xuất danh sách giáo viên//
         static void XuatDanhSachGV()
         {
             Console.WriteLine("\n--- DANH SÁCH GIÁO VIÊN ---");
