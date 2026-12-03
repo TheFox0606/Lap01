@@ -38,4 +38,3 @@ static string GetFeedback(string target, string guess)
     }
     return feedback;
 }
-```[cite: 1]
