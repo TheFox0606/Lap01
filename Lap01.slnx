@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="Bai2_QuanLySinhVien/Bai2_QuanLySinhVien.csproj" />
+  <Project Path="Bai3_QuanLySinhVienVaGiangVien/Bai3_QuanLySinhVienVaGiangVien.csproj" Id="3101b973-e4b8-4c3b-8ea2-c2fcfa0ed929" />
   <Project Path="Lap01-02/Bai1_ChuongTrinhDoanSo.csproj" />
   <Project Path="Lap01/Lap01-01.csproj" />
 </Solution>

@@ -1,10 +1,17 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Bai3_QuanLySinhVienVaGiangVien
+﻿namespace Bai3_QuanLySinhVienVaGiangVien
 {
-    internal class Person
+    public class Person
     {
+        public string MaSo { get; set; }
+        public string HoTen { get; set; }
+        public string Khoa { get; set; }
+        public object ChuyenMon { get; internal set; }
+
+        public Person(string maSo, string hoTen, string khoa, string chuyenMon)
+        {
+            MaSo = maSo;
+            HoTen = hoTen;
+            Khoa = khoa;
+        }
     }
 }
